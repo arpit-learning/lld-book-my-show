@@ -9,6 +9,7 @@ import dev.arpit.bookMyShow.services.*;
 import lombok.NonNull;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.time.LocalDateTime;
@@ -25,6 +26,8 @@ public class ShowController implements IShowController {
   @Autowired
   private IScreenService iScreenService;
 
+  @Override
+  @PostMapping(Endpoints.v1Shows)
   public ResponseEntity<@NonNull ResponseDto<CreateShowResponseDTO>> createShow(CreateShowRequestDTO requestDTO) {
     ResponseDto<CreateShowResponseDTO> responseDTO = new ResponseDto<>();
 
