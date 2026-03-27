@@ -18,8 +18,6 @@ public class TicketService implements ITicketService {
     private TicketRepository ticketRepository;
     @Autowired
     private IShowSeatService iShowSeatService;
-    @Autowired
-    private IUserService iUserService;
 
     @Override
     public Ticket bookTicket(Show show, List<ShowSeat> showSeats, User user) throws InvalidShowSeatException {
