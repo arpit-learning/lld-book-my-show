@@ -5,6 +5,7 @@ import lombok.*;
 import java.util.List;
 
 @Data
+@AllArgsConstructor
 public class MovieResponseDto {
   private long id;
   private String name;

@@ -10,7 +10,7 @@ import lombok.*;
 @AllArgsConstructor
 @NoArgsConstructor
 @Entity(name = "bms_show_seat_pricing")
-public class ShowSeatPricing extends BaseModel {
+public class ShowSeatTypePricing extends BaseModel {
   @ManyToOne(optional = false)
   @JoinColumn(name = "show_id", referencedColumnName = "id")
   private Show show;
