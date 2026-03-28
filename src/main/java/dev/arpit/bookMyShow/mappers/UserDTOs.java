@@ -12,4 +12,16 @@ public class UserDTOs {
         user.getMobile()
     );
   }
+
+  public static SignupResponseDto getSignupResponseDTO (User user) {
+    return new SignupResponseDto(
+        user.getId(),
+        user.getName(),
+        user.getEmail()
+    );
+  }
+
+  public static LoginResponseDto getLoginResponseDto(boolean isLoggedIn) {
+    return new LoginResponseDto(isLoggedIn);
+  }
 }
